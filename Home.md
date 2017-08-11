@@ -11,3 +11,10 @@ Work in progress links:
 * http://www.tivix.com/blog/working-with-wagtail-menus/
 * http://quod.org.uk
 * https://unsplash.com/search/photos/surgery
+
+More WIP Links (Aug 11th, 2017):
+
+* https://github.com/wagtail/wagtaildemo/blob/master/demo/models.py -- wagtail demo models
+* http://wagtailmenus.readthedocs.io/en/latest/index.html -- menu system
+* https://jossingram.wordpress.com/2014/07/01/adding-bread-crumbs-to-the-front-end-in-wagtail-cms/ -- Breadcrumbs example 1
+* https://bootsnipp.com/snippets/Rl7NA -- breadcrumbs example 2
